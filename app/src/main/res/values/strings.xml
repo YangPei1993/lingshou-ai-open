@@ -1,0 +1,1 @@
+<resources><string name="app_name">灵手AI</string><string name="accessibility_description">授权设备 UI 测试：读取目标应用控件并执行白名单操作；截图只在内存中用于视觉分析，不保存或导出。测试过程持续显示通知，可随时停止。不读取账号密码，不自动支付、安装或解锁。</string></resources>

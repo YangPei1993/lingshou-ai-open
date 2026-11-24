@@ -1,0 +1,25 @@
+# Gradle / Kotlin
+.gradle/
+.kotlin/
+build/
+**/build/
+local.properties
+
+# IDE / OS
+.idea/
+*.iml
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# 构建产物与发布包（发布时用 git tag 标记，不提交 APK）
+dist/
+*.apk
+*.aab
+
+# 签名：密钥库与口令只放本地，不入库
+keystore.properties
+*.jks
+*.keystore

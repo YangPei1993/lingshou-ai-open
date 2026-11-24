@@ -1,0 +1,4 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 只用于调起离线系统权限弹窗的调试夹具，不访问摄像头。 -->
+    <uses-permission android:name="android.permission.CAMERA" />
+</manifest>

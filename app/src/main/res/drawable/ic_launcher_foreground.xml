@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 白色对话气泡 + 星光：对话里交代一件事，助手替你在手机上办好。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:fillColor="#FFFFFF"
+        android:pathData="M42,32H66A12,12 0 0 1 78,44V56A12,12 0 0 1 66,68H48L37,77L38.5,67.6A12,12 0 0 1 30,56V44A12,12 0 0 1 42,32Z"/>
+    <path android:fillColor="#5B4BEA"
+        android:pathData="M54,40Q55.6,48.4 64,50Q55.6,51.6 54,60Q52.4,51.6 44,50Q52.4,48.4 54,40Z"/>
+    <path android:fillColor="#8B5CF6"
+        android:pathData="M66,37Q66.6,40.4 70,41Q66.6,41.6 66,45Q65.4,41.6 62,41Q65.4,40.4 66,37Z"/>
+</vector>
