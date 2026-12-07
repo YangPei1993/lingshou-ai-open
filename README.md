@@ -6,12 +6,12 @@
 
 [![灵手 AI：隔离模拟器中的离线沙盒与运行控制条实录](docs/media/launch-cover.webp)](https://github.com/YangPei1993/lingshou-ai-open/releases/download/v5.3.0-preview.1/lingshou-offline-demo.mp4)
 
-*上图和视频来自签名预览版的离线沙盒。演示的是本机探索和手动停止，不是云端 Agent 推理。*
+*上图和视频来自签名预览版的离线沙盒。演示的是本机探索、暂停和停止入口，不是云端 Agent 推理。*
 
 <details>
 <summary>在 GitHub 内展开 23 秒演示（无需下载）</summary>
 
-![灵手 AI 离线试跑：启动沙盒、自动探索、暂停和停止](docs/media/offline-demo.gif)
+![灵手 AI 离线试跑：启动沙盒、自动探索、暂停与停止控件](docs/media/offline-demo.gif)
 
 </details>
 

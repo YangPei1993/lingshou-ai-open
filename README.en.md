@@ -11,7 +11,7 @@
 <details>
 <summary>Play the 23-second demo here</summary>
 
-![Lingshou AI starts the sandbox, explores it, then pauses and stops from the overlay](docs/media/offline-demo.gif)
+![Lingshou AI explores the sandbox and pauses with the stop control visible](docs/media/offline-demo.gif)
 
 </details>
 
