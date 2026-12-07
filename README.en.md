@@ -2,18 +2,11 @@
 
 **Describe a task for an Android app you authorize. The model suggests the next action; the phone decides whether it can run.**
 
-[Download preview APKs](https://github.com/YangPei1993/lingshou-ai-open/releases/tag/v5.3.0-preview.1) · [Watch the offline demo](https://github.com/YangPei1993/lingshou-ai-open/releases/download/v5.3.0-preview.1/lingshou-offline-demo.mp4) · [简体中文](README.md) · [MIT license](LICENSE)
+[Download preview APKs](https://github.com/YangPei1993/lingshou-ai-open/releases/tag/v5.3.0-preview.1) · [Interactive demo](https://yangpei1993.github.io/lingshou-ai-open/demo/) · [简体中文](README.md) · [MIT license](LICENSE)
 
-[![An actual Lingshou AI preview running in the offline sandbox, with its stop controls visible](docs/media/launch-cover.webp)](https://github.com/YangPei1993/lingshou-ai-open/releases/download/v5.3.0-preview.1/lingshou-offline-demo.mp4)
+[![Lingshou AI goes from a chat goal and consent to browsing mock camping notes and returning a checklist](docs/media/canvas-demo.gif)](https://yangpei1993.github.io/lingshou-ai-open/demo/)
 
-*Recorded on an isolated emulator using the signed preview. This shows offline exploration, not cloud Agent inference.*
-
-<details>
-<summary>Play the 23-second demo here</summary>
-
-![Lingshou AI explores the sandbox and pauses with the stop control visible](docs/media/offline-demo.gif)
-
-</details>
+*Animated walkthrough with a fictional notes app and sample content, not a real model run. For actual footage of the preview build, see the [offline sandbox recording](https://github.com/YangPei1993/lingshou-ai-open/releases/download/v5.3.0-preview.1/lingshou-offline-demo.mp4).*
 
 Lingshou AI is an open-source Android agent for navigating apps, reading information, and automating bounded workflows. It prefers Android accessibility controls over fixed screen coordinates. An optional vision model and on-device OCR can help with screens that expose few controls.
 

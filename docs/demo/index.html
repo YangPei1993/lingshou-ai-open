@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="灵手 AI 的手机任务交互演示：从填写目标、确认外发，到浏览示例笔记与回报任务结果。">
+  <title>灵手 AI · 手机任务演示</title>
+  <link rel="stylesheet" href="./demo.css">
+  <script src="./demo.js" defer></script>
+</head>
+<body>
+  <main class="demo">
+    <nav class="nav" aria-label="项目链接">
+      <a class="brand" href="https://github.com/YangPei1993/lingshou-ai-open">灵手 AI</a>
+      <a class="download" href="https://github.com/YangPei1993/lingshou-ai-open/releases/tag/v5.3.0-preview.1">下载预览版 ↗</a>
+    </nav>
+    <h1 class="sr-only">灵手 AI 手机任务演示</h1>
+    <canvas id="stage" width="1200" height="636" role="img" aria-label="灵手 AI 会话界面和原创模拟笔记应用的分步动画。下方可以选择步骤和暂停播放。">
+      演示依次展示：在灵手 AI 首页写目标，确认外发范围，浏览模拟笔记，最后把露营清单返回到会话。
+    </canvas>
+    <div class="transport" aria-label="演示播放控制">
+      <button id="play" class="play" type="button">播放</button>
+      <div id="chapters" class="chapters" aria-label="演示步骤">
+        <button type="button" data-chapter="0"><span>01</span> 写目标</button>
+        <button type="button" data-chapter="1"><span>02</span> 确认范围</button>
+        <button type="button" data-chapter="2"><span>03</span> 查看执行</button>
+        <button type="button" data-chapter="3"><span>04</span> 读结果</button>
+      </div>
+    </div>
+    <p class="foot">交互示意 · 笔记应用及内容均为原创构造，并非真实应用截图。演示不连接模型或第三方应用。</p>
+    <p id="status" class="sr-only" aria-live="polite"></p>
+  </main>
+</body>
+</html>

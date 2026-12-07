@@ -2,18 +2,11 @@
 
 **用自然语言操作你授权的 Android 应用。能暂停、能停止，第一次试用不用 API Key。**
 
-[下载预览版 APK](https://github.com/YangPei1993/lingshou-ai-open/releases/tag/v5.3.0-preview.1) · [看实录](https://github.com/YangPei1993/lingshou-ai-open/releases/download/v5.3.0-preview.1/lingshou-offline-demo.mp4) · [English](README.en.md) · [MIT](LICENSE)
+[下载预览版 APK](https://github.com/YangPei1993/lingshou-ai-open/releases/tag/v5.3.0-preview.1) · [交互演示](https://yangpei1993.github.io/lingshou-ai-open/demo/) · [English](README.en.md) · [MIT](LICENSE)
 
-[![灵手 AI：隔离模拟器中的离线沙盒与运行控制条实录](docs/media/launch-cover.webp)](https://github.com/YangPei1993/lingshou-ai-open/releases/download/v5.3.0-preview.1/lingshou-offline-demo.mp4)
+[![灵手 AI 从会话首页写目标、确认范围、浏览模拟露营笔记，到返回装备清单](docs/media/canvas-demo.gif)](https://yangpei1993.github.io/lingshou-ai-open/demo/)
 
-*上图和视频来自签名预览版的离线沙盒。演示的是本机探索、暂停和停止入口，不是云端 Agent 推理。*
-
-<details>
-<summary>在 GitHub 内展开 23 秒演示（无需下载）</summary>
-
-![灵手 AI 离线试跑：启动沙盒、自动探索、暂停与停止控件](docs/media/offline-demo.gif)
-
-</details>
+*界面动画示意：按灵手 AI 的会话和运行状态绘制，笔记界面及内容均为原创构造，不是真实小红书截图或模型实录。实际安装试跑见 [离线沙盒录屏](https://github.com/YangPei1993/lingshou-ai-open/releases/download/v5.3.0-preview.1/lingshou-offline-demo.mp4)。*
 
 **先离线试用，再接入模型。** 比如，完成试跑后可以在会话页发给 Agent：「打开沙盒的『查看详情』，告诉我当前关卡，然后停止。」模型提出下一步，手机核对目标应用、界面和安全限制，执行过程会显示在会话里。
 
