@@ -2,9 +2,9 @@
 
 # Lingshou AI · 灵手 AI
 
-**Open-Source, Consent-First Android AI Agent (No Root)**
+**Open-Source, Consent-First Android AI Agent (No Root) · Autonomous Mobile App Automation**
 
-Describe a task for Android apps you explicitly authorize: the model only **proposes** the next action, while the phone **enforces** what can actually run.<br/>
+Automate Android apps you explicitly authorize (such as WeChat, Xiaohongshu / RedNote, Feishu, shopping, or notes apps) with natural language: the model only **proposes** the next action, while the phone **enforces** what can actually run.<br/>
 Built with **Accessibility + Vision / On-Device OCR**, **Cross-App Workflows**, **Optional Shizuku Virtual Display**, and **MCP / Skills / Local RAG**.
 
 [![GitHub Release](https://img.shields.io/github/v/release/YangPei1993/lingshou-ai-open?include_prereleases&label=Preview%20APK&color=2563eb)](https://github.com/YangPei1993/lingshou-ai-open/releases/tag/v5.3.0-preview.1)
@@ -81,6 +81,17 @@ flowchart LR
   - **Assistant Tools**: Combine screen tasks with **local BM25 knowledge search**, user-reviewed **`SKILL.md` skills**, **experience memory / task journals**, and **user-configured HTTPS MCP servers**.
 - **Optional Shizuku Background Virtual Display**: On devices where you install and authorize Shizuku, target apps can run on an isolated virtual display with every safety gate intact (falls back to foreground when unavailable).
 - **BYOK Model Support**: Works with **OpenAI-compatible (`chat/completions`)** and **Anthropic (`/v1/messages`)** endpoints. API keys are encrypted via **Android Keystore** and bound to the service origin.
+
+### Example Personal Automation Workflows
+
+Works across standard Android apps you authorize (e.g., **WeChat**, **Xiaohongshu / RedNote**, **Feishu / DingTalk**, **e-commerce**, **notes**, or **browsers**) without private app APIs or root:
+
+| Natural-Language Request | How Lingshou AI Runs It |
+| --- | --- |
+| *"Browse my saved Xiaohongshu camping notes and compile a gear checklist"* | **Agent**: Navigates pages, extracts key details, and returns a structured summary in chat |
+| *"Collect schedule/order details from WeChat and organize them into my notes app"* | **Cross-App**: Matches only the apps explicitly authorized for the task on device |
+| *"Compare specs and prices across a few listings in my shopping app"* | **Hybrid Perception + Safety Floors**: Summarizes info while blocking any payment/checkout tap unless you confirm on the overlay |
+| *"Watch this page for 30 minutes and act on matching updates, or run every Monday at 9 AM"* | **Continuous / Scheduled + Skills & Knowledge**: Bounded runs with pause/stop always visible |
 
 ---
 
