@@ -2,6 +2,8 @@
 
 首个公开快照：核心测试 196 项全部通过；项目检查、报告测试、Android Debug/Release 构建和 Lint 通过。Android 36.1 离线模拟器上，仪器测试 168 项通过、0 项失败，另有 3 项按需测试未启用（真实模型连接、显示器截图、系统权限弹窗）。
 
+上述为本地结果。首轮 [GitHub Actions](https://github.com/YangPei1993/lingshou-ai-open/actions/runs/45331379389) 的构建检查通过，但 Android 14 模拟器的一项模型选择 UI 测试未找到预期控件，不能据此宣称所有 CI 测试均通过。
+
 使用 JDK 17 和 Android SDK，在仓库根目录运行：
 
 ```bash
