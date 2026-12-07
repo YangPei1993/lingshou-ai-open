@@ -1,12 +1,21 @@
 # 灵手 AI · Lingshou AI
 
-**用自然语言操作你授权的 Android 应用。模型提议下一步，手机决定能不能执行。**
+**用自然语言操作你授权的 Android 应用。能暂停、能停止，第一次试用不用 API Key。**
 
-[English](README.en.md) · [快速开始](#快速开始) · [隐私与安全](#隐私与安全) · [使用指南](docs/GUIDE.md) · [MIT](LICENSE)
+[下载预览版 APK](https://github.com/YangPei1993/lingshou-ai-open/releases/tag/v5.3.0-preview.1) · [看实录](https://github.com/YangPei1993/lingshou-ai-open/releases/download/v5.3.0-preview.1/lingshou-offline-demo.mp4) · [English](README.en.md) · [MIT](LICENSE)
 
-想让手机替你在几个页面之间找信息、重复点一组按钮，或在限定时间内盯住一个页面？给灵手 AI 一个目标，它会逐步读取界面、选择下一步，并在会话里告诉你做了什么。你可以先用**无网络、无账号、无真实支付的离线沙盒**试跑，不需要申请模型 Key。
+[![灵手 AI：隔离模拟器中的离线沙盒与运行控制条实录](docs/media/launch-cover.webp)](https://github.com/YangPei1993/lingshou-ai-open/releases/download/v5.3.0-preview.1/lingshou-offline-demo.mp4)
 
-> 例如：在离线沙盒打开「查看详情」，告诉我当前关卡，然后停止。
+*上图和视频来自签名预览版的离线沙盒。演示的是本机探索和手动停止，不是云端 Agent 推理。*
+
+<details>
+<summary>在 GitHub 内展开 23 秒演示（无需下载）</summary>
+
+![灵手 AI 离线试跑：启动沙盒、自动探索、暂停和停止](docs/media/offline-demo.gif)
+
+</details>
+
+**先离线试用，再接入模型。** 比如，完成试跑后可以在会话页发给 Agent：「打开沙盒的『查看详情』，告诉我当前关卡，然后停止。」模型提出下一步，手机核对目标应用、界面和安全限制，执行过程会显示在会话里。
 
 ## 能做什么
 
@@ -22,7 +31,16 @@
 
 ## 快速开始
 
-当前是 **5.3-dev 源码预览**，没有预编译 APK。准备 **JDK 17、Android SDK Platform 35、adb**；设备需 **Android 8.0+（API 26）**，截图感知需 **Android 14+**。建议先用 ARM64 模拟器或备用设备；若用 x86_64 模拟器，在构建命令末尾加 `-PextraAbi=x86_64`。
+在 [预览版下载页](https://github.com/YangPei1993/lingshou-ai-open/releases/tag/v5.3.0-preview.1) 下载并安装**灵手 AI**和**离线沙盒**两个 APK。建议用 ARM 备用机或 ARM64 模拟器；系统需 **Android 8.0+（API 26）**，截图感知需 **Android 14+**。预览包用专用证书签名；如果手机已有不同签名的版本，不能直接覆盖，请优先使用备用设备，不要为试用删除已有数据。
+
+1. **先离线跑一次。** 在测试设备上手动开启「灵手 AI」无障碍服务，并允许通知，以便运行时随时停止。从会话页左上角菜单进入「测试工具」，目标选「内置离线沙盒」。保持模型关闭、规则留空，建议时长设为 1 分钟；默认白名单已包含沙盒按钮。勾选授权后点「开始测试」，再试着展开悬浮条、暂停或停止。
+2. **再试 Agent。** 在「设置 → 模型」保存自己的 API Key 并测试连接。感知选**仅文本**，保持「完全放开」和视觉坐标点击关闭。回到会话页选沙盒，发送上面的示例目标，查看并确认外发范围。Agent 需要支持工具调用的模型。
+
+> 离线试用不联网，也不会理解自然语言目标。Agent 和规则模式需要模型服务；仅文本模式不发截图，但会发送完成任务所需的界面文字和上下文。
+
+### 从源码构建
+
+准备 **JDK 17、Android SDK Platform 35、adb**。若用 x86_64 模拟器，在构建命令末尾加 `-PextraAbi=x86_64`。
 
 ```bash
 git clone https://github.com/YangPei1993/lingshou-ai-open.git
@@ -33,11 +51,6 @@ adb install -r sandbox/build/outputs/apk/debug/sandbox-debug.apk
 ```
 
 首次构建会下载依赖和 Gradle。如果找不到 SDK，请设置 `ANDROID_HOME`，或在本机 `local.properties` 中配置 `sdk.dir`。若连接了多台设备，请用 `adb -s <序列号> install ...` 明确指定测试设备。
-
-1. **先离线跑一次。** 在测试设备的系统设置中手动为「灵手 AI」开启无障碍服务。打开「测试工具」，目标选「离线 UI 测试沙盒」；保持模型关闭，处理规则留空，把时长设为 1 分钟。白名单加入「开始游戏」「查看详情」「下一关」「返回游戏」「首页」，点「开始测试」，再试着用悬浮条停止。
-2. **再试 Agent。** 在「设置 → 模型」选择服务、保存自己的 API Key 并测试连接。把感知设为**仅文本**，保持「完全放开」和视觉坐标点击关闭。回到会话页选沙盒，发送上面的示例目标，查看并确认外发范围。Agent 需要支持工具调用的模型。
-
-> 离线步骤演示本机探索与停止，不会理解自然语言目标。Agent 和规则模式需要模型服务；仅文本模式不发截图，但会发送完成任务所需的界面文字和上下文。
 
 ## 隐私与安全
 
